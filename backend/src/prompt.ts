@@ -41,7 +41,7 @@ Acceptance Criteria:
 ${acceptanceCriteria}
 `
 
-  if (summary) {
+  if (summary?.trim()) {
     userPrompt += `\nSummary:
 ${summary}
 `
