@@ -643,7 +643,7 @@ function App() {
                 className="form-textarea"
                 value={formData.summary}
                 onChange={(e) => handleInputChange('summary', e.target.value)}
-                placeholder="Enter a short summary (optional)..."
+                placeholder="Short summary of the story (optional)..."
                 spellCheck={false}
                 data-gramm="false"
                 data-gramm_editor="false"
